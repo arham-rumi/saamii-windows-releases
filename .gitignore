@@ -1,0 +1,17 @@
+# Only the reviewed public documents belong in this releases-only repository.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/FIRST-TIME-SETUP.md
+!/CREDITS.md
+!/PRIVACY.md
+!/SUPPORT.md
+!/release-notes/
+/release-notes/*
+!/release-notes/0.1.24.md
+!/checksums/
+/checksums/*
+!/checksums/Saamii-0.1.24-SHA256SUMS.txt
+
+# Future versions require an explicit reviewed addition to this allowlist.
