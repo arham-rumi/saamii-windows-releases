@@ -7,6 +7,15 @@
 !/CREDITS.md
 !/PRIVACY.md
 !/SUPPORT.md
+!/TESTER-CHECKLIST.md
+!/.github/
+/.github/*
+!/.github/ISSUE_TEMPLATE/
+/.github/ISSUE_TEMPLATE/*
+!/.github/ISSUE_TEMPLATE/01-setup-session.yml
+!/.github/ISSUE_TEMPLATE/02-false-warning.yml
+!/.github/ISSUE_TEMPLATE/03-missed-skip.yml
+!/.github/ISSUE_TEMPLATE/config.yml
 !/release-notes/
 /release-notes/*
 !/release-notes/0.1.24.md

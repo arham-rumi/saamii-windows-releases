@@ -1,0 +1,87 @@
+{
+  "name": "Setup or session problem",
+  "description": "Report installation, model, microphone, recording, processing or recovery problems.",
+  "title": "[Setup/session]: ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Public issues are visible to everyone. Written details are enough: do not attach voice recordings, transcripts, personal paths, unrelated screenshots, credentials or device serial numbers. Do not paste private paths from error messages. Participation is voluntary. Saamii does not submit anything automatically. For an optional short walkthrough, see https://github.com/arham-rumi/saamii-windows-releases/blob/master/TESTER-CHECKLIST.md ."
+      }
+    },
+    {
+      "type": "input",
+      "id": "app-version",
+      "attributes": {
+        "label": "Saamii version",
+        "description": "Find it in Help → About Saamii. If installation failed, use the installer filename.",
+        "placeholder": "0.1.24"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "stage",
+      "attributes": {
+        "label": "Where did the problem happen?",
+        "description": "Choose the closest step.",
+        "options": [
+          "Installation",
+          "Model download or import",
+          "Microphone selection or Test microphone",
+          "Prepare",
+          "Start or recording",
+          "Stop, processing or report",
+          "Record again, Change passage or Cancel",
+          "Close or interruption recovery",
+          "Other / not sure"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "what-happened",
+      "attributes": {
+        "label": "What happened and what did you expect?",
+        "description": "Describe the steps, expected behavior, actual behavior and visible message. Remove private paths; do not paste logs or recordings."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "recovery",
+      "attributes": {
+        "label": "Could you recover?",
+        "description": "A repeat is optional. Select Not tried when you have not checked.",
+        "options": [
+          "Not tried",
+          "Fresh Prepare/Start worked",
+          "Restarting Saamii worked",
+          "The problem remains",
+          "Other / not sure"
+        ]
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "context",
+      "attributes": {
+        "label": "Optional context",
+        "description": "Windows version and microphone type if known; noise, quiet voice, repetitions/later returns, approximate duration/processing wait, and whether it happened again. No identifying details."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

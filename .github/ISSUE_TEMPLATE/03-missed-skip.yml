@@ -1,0 +1,87 @@
+{
+  "name": "Possible missed skip",
+  "description": "An ayah you believe you omitted was not flagged as a possible skip.",
+  "title": "[Possible missed skip]: ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Public issues are visible to everyone. Written details are enough: do not attach voice recordings, transcripts, personal paths, unrelated screenshots, credentials or device serial numbers. Do not paste private paths from error messages. Participation is voluntary. Saamii does not submit anything automatically. For an optional short walkthrough, see https://github.com/arham-rumi/saamii-windows-releases/blob/master/TESTER-CHECKLIST.md ."
+      }
+    },
+    {
+      "type": "input",
+      "id": "app-version",
+      "attributes": {
+        "label": "Saamii version",
+        "description": "Find it in Help → About Saamii. If installation failed, use the installer filename.",
+        "placeholder": "0.1.24"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "passage",
+      "attributes": {
+        "label": "Surah and selected ayah range",
+        "description": "Use surah/ayah numbers, not a transcript.",
+        "placeholder": "112:1–4 (Al-Ikhlas)"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "omitted-order",
+      "attributes": {
+        "label": "Which ayah was omitted, and what order did you recite?",
+        "description": "Ayah IDs/order only. State whether you returned to the omitted ayah later. For a start/end gap or an unfinished passage, describe that explicitly; these can remain uncertain rather than flagged.",
+        "placeholder": "Omitted 112:3; recited 112:1, 112:2, 112:4; did not return to 112:3."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "app-result",
+      "attributes": {
+        "label": "What did Saamii show for that ayah?",
+        "description": "Give its ID and status/uncertainty, or say no report was produced. Mention whether this was real Experimental practice or Sample preview."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "certainty",
+      "attributes": {
+        "label": "How sure are you about the omission?",
+        "description": "This is your observation, not a verified accuracy label.",
+        "options": [
+          "Sure",
+          "Partly sure",
+          "Not sure"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "context",
+      "attributes": {
+        "label": "Optional context",
+        "description": "Windows version and microphone type if known; noise, quiet voice, repetitions/later returns, approximate duration/processing wait, and whether it happened again. No identifying details."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

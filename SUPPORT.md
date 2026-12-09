@@ -3,9 +3,17 @@
 Start with [first-time setup](FIRST-TIME-SETUP.md) and the
 [0.1.24 preview notes](release-notes/0.1.24.md).
 
-For help, contact [info@arhamrumi.com](mailto:info@arhamrumi.com). If this
-repository's **Issues** section is enabled, you can also open a public issue.
-Nothing is submitted automatically by the app.
+Try the [short tester checklist](TESTER-CHECKLIST.md), then choose a public
+[issue form](https://github.com/arham-rumi/saamii-windows-releases/issues/new/choose):
+
+- **Setup or session problem:** installation, model import, microphone,
+  preparation, recording, processing waits, retry or cancellation.
+- **Possible false warning:** an ayah you believe you recited was flagged.
+- **Possible missed skip:** an ayah you believe you omitted was not flagged.
+
+GitHub requires sign-in to submit an issue. For optional email help, contact
+[info@arhamrumi.com](mailto:info@arhamrumi.com). No email address or name is
+requested in the forms, and nothing is submitted automatically by the app.
 
 Useful details include:
 

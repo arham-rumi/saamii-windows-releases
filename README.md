@@ -10,9 +10,8 @@ Every feature is free and will always remain free.
 
 ## Download and get started
 
-Open this repository's **Releases** section for published Windows installers.
-If no releases are listed, no download has been published here yet. The current
-prepared preview is **0.1.24**; see the [preview notes](release-notes/0.1.24.md)
+[Download the 0.1.24 experimental preview](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.1.24).
+See the [preview notes](release-notes/0.1.24.md)
 for its scope, filenames, checksums and model download links.
 
 1. Download the release's setup EXE and install it. Python, uv and Visual Studio
@@ -45,6 +44,9 @@ automatic repository source archives contain these public documents, not the
 installer or private app code.
 
 See [credits](CREDITS.md), [privacy](PRIVACY.md) and [help and feedback](SUPPORT.md).
+Try the [short tester checklist](TESTER-CHECKLIST.md), then report a setup/session
+problem, possible false warning or missed skip using the [issue forms](https://github.com/arham-rumi/saamii-windows-releases/issues/new/choose).
+Written feedback is enough; do not attach private recordings or transcripts.
 
 Developed by [Arham Rumi](https://arhamrumi.com/) ·
 [info@arhamrumi.com](mailto:info@arhamrumi.com).

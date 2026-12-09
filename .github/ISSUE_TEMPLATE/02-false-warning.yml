@@ -1,0 +1,87 @@
+{
+  "name": "Possible false warning",
+  "description": "An ayah you believe you recited was flagged as a possible skip.",
+  "title": "[Possible false warning]: ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Public issues are visible to everyone. Written details are enough: do not attach voice recordings, transcripts, personal paths, unrelated screenshots, credentials or device serial numbers. Do not paste private paths from error messages. Participation is voluntary. Saamii does not submit anything automatically. For an optional short walkthrough, see https://github.com/arham-rumi/saamii-windows-releases/blob/master/TESTER-CHECKLIST.md ."
+      }
+    },
+    {
+      "type": "input",
+      "id": "app-version",
+      "attributes": {
+        "label": "Saamii version",
+        "description": "Find it in Help → About Saamii. If installation failed, use the installer filename.",
+        "placeholder": "0.1.24"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "passage",
+      "attributes": {
+        "label": "Surah and selected ayah range",
+        "description": "Use surah/ayah numbers, not a transcript.",
+        "placeholder": "112:1–4 (Al-Ikhlas)"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "recited-order",
+      "attributes": {
+        "label": "Which ayat did you actually recite, and in what order?",
+        "description": "Ayah IDs/order only. Mention pauses, restarts or returning to the flagged ayah later. Say when you are unsure.",
+        "placeholder": "112:1, 112:2, 112:3, 112:4; no later return."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "app-result",
+      "attributes": {
+        "label": "Which ayah did Saamii flag?",
+        "description": "Give the ayah ID and the visible status, such as Check for a possible skip. Mention whether this was real Experimental practice or Sample preview."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "certainty",
+      "attributes": {
+        "label": "How sure are you about what you recited?",
+        "description": "This is your observation, not a verified accuracy label.",
+        "options": [
+          "Sure",
+          "Partly sure",
+          "Not sure"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "context",
+      "attributes": {
+        "label": "Optional context",
+        "description": "Windows version and microphone type if known; noise, quiet voice, repetitions/later returns, approximate duration/processing wait, and whether it happened again. No identifying details."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}
