@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/saamii-logo-forest.png" alt="Saamii — Forest logo" width="480">
+</p>
+
 # Saamii for Windows
 
 **Listen. Recite. Reflect.**

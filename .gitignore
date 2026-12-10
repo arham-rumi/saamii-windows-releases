@@ -1,4 +1,4 @@
-# Only the reviewed public documents belong in this releases-only repository.
+# Only reviewed public documents and the approved logo belong in this repository.
 /*
 !/.gitignore
 !/.gitattributes
@@ -8,6 +8,9 @@
 !/PRIVACY.md
 !/SUPPORT.md
 !/TESTER-CHECKLIST.md
+!/assets/
+/assets/*
+!/assets/saamii-logo-forest.png
 !/.github/
 /.github/*
 !/.github/ISSUE_TEMPLATE/

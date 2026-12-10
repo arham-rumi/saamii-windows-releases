@@ -2,4 +2,5 @@
 .gitattributes text eol=lf
 .gitignore text eol=lf
 *.md text eol=lf
+assets/*.png -text
 checksums/*-SHA256SUMS.txt text eol=lf
