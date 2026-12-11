@@ -15,7 +15,7 @@
       "attributes": {
         "label": "Saamii version",
         "description": "Find it in Help → About Saamii. If installation failed, use the installer filename.",
-        "placeholder": "0.1.24"
+        "placeholder": "0.1.29"
       },
       "validations": {
         "required": true

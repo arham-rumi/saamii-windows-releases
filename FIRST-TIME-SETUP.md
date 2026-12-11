@@ -1,18 +1,20 @@
-# Saamii 0.1.24: first-time setup
+# Saamii 0.1.29: first-time setup
 
-These instructions are for the installed Windows x64 experimental preview.
+These instructions are for the installed Windows x64 app.
 You do not need Python, uv, Visual Studio or a development environment.
 All app features are free. Model downloads require internet access once;
 normal practice runs locally afterward.
 
 ## Install
 
-1. Download `Saamii-Setup-0.1.24-dev.exe` from the publisher's GitHub release.
-   Keep the matching `Saamii-0.1.24-SHA256SUMS.txt` if checking your download.
-2. Run the installer. Read the recipient terms and Microsoft appendix, select
+1. Download `Saamii-Setup-0.1.29.exe` from the [GitHub release](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.1.29).
+   Keep the matching `Saamii-0.1.29-SHA256SUMS.txt` if checking your download.
+2. Close Saamii, then run the installer. Recognized existing versions update in
+   the same folder without uninstalling. Model files are kept. Read the recipient
+   terms and Microsoft appendix, select
    the acceptance checkbox if you agree, then continue. Installation is per-user.
    The installer is unsigned, so Windows may show an unfamiliar-app warning.
-3. Open Saamii from its installed shortcut. Its title/About should show 0.1.24.
+3. Open Saamii from its installed shortcut. Its title/About should show 0.1.29.
    Keep **Tools → Sample preview** unchecked for real microphone practice.
 
 The sources-and-notices ZIP contains matching third-party materials; it is
@@ -87,8 +89,8 @@ and prepare a fresh attempt. Reconnecting does not automatically record.
 In PowerShell, open the folder holding your installer and companion ZIP:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Saamii-Setup-0.1.24-dev.exe
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Saamii-0.1.24-sources-and-notices.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Saamii-Setup-0.1.29.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Saamii-0.1.29-sources-and-notices.zip
 ```
 
 Compare each result with the release's checksum file; letter case is irrelevant.
@@ -101,7 +103,7 @@ Model import performs its own integrity check against these pinned values:
 3a9d79091d3c680c22dfa9af3dc8dfa12e62f6f9eb94bad36361393453a5583c  LICENSE
 ```
 
-This preview can miss omissions or give false warnings. It does not assess
+Saamii can miss omissions or give false warnings. It does not assess
 individual missing words, pronunciation or tajweed, and cannot certify correct
 recitation. Processing is local; practice audio, transcripts and reports are
 not saved by the app or uploaded. The public model persists separately;

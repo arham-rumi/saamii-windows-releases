@@ -1,10 +1,10 @@
 # Short tester checklist
 
-Try what is convenient in Saamii **0.1.24 Experimental Preview**. A short attempt
+Try what is convenient in Saamii **0.1.29**. A short attempt
 is enough; skip anything you cannot check. You can keep using your laptop for
 other work. No voice recording or transcript needs to be submitted.
 
-1. **Install and prepare.** Get the [experimental release](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.1.24).
+1. **Install and prepare.** Get the [release](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.1.29).
    Follow [first-time setup](FIRST-TIME-SETUP.md) for the separate model import.
    Note the version in **Help → About Saamii** and any setup error.
 2. **Use real practice.** Leave **Tools → Sample preview** unchecked. Sample
@@ -35,7 +35,7 @@ do not attach private recordings, transcripts, personal paths, unrelated desktop
 screenshots, credentials or device serial numbers. A written description is
 enough. The app does not submit anything automatically.
 
-This preview can miss skips or give false warnings. No warning does not certify
+Saamii can miss skips or give false warnings. No warning does not certify
 correct recitation; individual words, pronunciation and tajweed are outside
 Phase 1. An observation is useful feedback, not a verified accuracy measurement.
 Use Saamii alongside a qualified Quran teacher. Every feature remains free.

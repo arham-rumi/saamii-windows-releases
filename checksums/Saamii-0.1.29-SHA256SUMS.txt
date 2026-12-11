@@ -1,0 +1,2 @@
+8503be4f35be1ac23983733511ad0d0edecaff49691cb86f485605d2b2944e60  Saamii-Setup-0.1.29.exe
+ec6c13bdd1caea2466ac6b31ab40cc173821b753ece52937d37a2265d7d2ee8e  Saamii-0.1.29-sources-and-notices.zip

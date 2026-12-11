@@ -14,8 +14,8 @@ Every feature is free and will always remain free.
 
 ## Download and get started
 
-[Download the 0.1.24 experimental preview](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.1.24).
-See the [preview notes](release-notes/0.1.24.md)
+[Download Saamii 0.1.29](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.1.29).
+See the [release notes](release-notes/0.1.29.md)
 for its scope, filenames, checksums and model download links.
 
 1. Download the release's setup EXE and install it. Python, uv and Visual Studio
@@ -25,11 +25,15 @@ for its scope, filenames, checksums and model download links.
 3. Select and test your microphone, choose a passage, then **Prepare → Start**.
 4. Recite, press **Stop**, wait for processing and review the findings.
 
-After installation and model setup, practice works offline. The preview is
+After installation and model setup, practice works offline. Saamii is
 for Windows x64 and Hafs 'an Asim, with up to 20 consecutive ayat in one surah
 and sessions shorter than the ten-minute recording limit.
 
-## Experimental preview
+Existing users: close Saamii and run the new installer. Recognized versions
+update in place, preserving model files and the desktop-shortcut preference.
+This release also includes the Forest wordmark and Windows icons.
+
+## Scope and limitations
 
 Saamii can give false warnings, miss omissions or remain uncertain. It does
 not assess individual missing words, pronunciation or tajweed, and cannot

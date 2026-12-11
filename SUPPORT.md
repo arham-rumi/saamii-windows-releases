@@ -1,7 +1,7 @@
 # Help and feedback
 
 Start with [first-time setup](FIRST-TIME-SETUP.md) and the
-[0.1.24 preview notes](release-notes/0.1.24.md).
+[0.1.29 release notes](release-notes/0.1.29.md).
 
 Try the [short tester checklist](TESTER-CHECKLIST.md), then choose a public
 [issue form](https://github.com/arham-rumi/saamii-windows-releases/issues/new/choose):
@@ -33,6 +33,6 @@ issues. A separately requested evaluation recording would need its own
 permission and retention agreement. A short written description is enough
 to start a report.
 
-Saamii is an experimental practice aid. It can miss omissions or give false
+Saamii is a practice aid. It can miss omissions or give false
 warnings; it does not assess pronunciation or tajweed and does not replace a
 qualified Quran teacher. Every feature remains free.
