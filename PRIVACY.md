@@ -10,6 +10,13 @@ Recording begins only when you choose **Start**. **Test microphone** is a
 separate short sound check whose input is discarded. Cancel discards an
 attempt; an interruption does not authorize automatic recording afterward.
 
+**Copy report for feedback** writes an optional summary to the system clipboard
+only when you choose it. It includes app version, passage references, duration
+and fixed finding labels, without audio, transcripts, identifiers or personal
+details. Copied text may remain in Windows clipboard history or synchronization
+after Review closes. Review it before sharing; Saamii does not erase clipboard
+history or automatically paste/submit it.
+
 The imported public recognition model is stored locally for reuse. Windows
 installation metadata and the local terms-acceptance receipt are separate
 from practice data. The receipt records the terms revision and document hashes,

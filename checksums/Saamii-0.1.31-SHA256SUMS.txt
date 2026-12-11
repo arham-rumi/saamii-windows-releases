@@ -1,0 +1,2 @@
+b9183f3c5ec9925b010a29718f5b6579ed89a9db10b22c3a0d80c1a7d9414bbf  Saamii-Setup-0.1.31.exe
+2f1ebccdd46c0847203b49c253792de37e3a8b8e40f4bfe3ee20a2e8e0eea069  Saamii-0.1.31-sources-and-notices.zip

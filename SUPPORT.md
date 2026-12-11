@@ -1,7 +1,7 @@
 # Help and feedback
 
 Start with [first-time setup](FIRST-TIME-SETUP.md) and the
-[0.1.29 release notes](release-notes/0.1.29.md).
+[0.1.31 release notes](release-notes/0.1.31.md).
 
 Try the [short tester checklist](TESTER-CHECKLIST.md), then choose a public
 [issue form](https://github.com/arham-rumi/saamii-windows-releases/issues/new/choose):
@@ -14,6 +14,11 @@ Try the [short tester checklist](TESTER-CHECKLIST.md), then choose a public
 GitHub requires sign-in to submit an issue. For optional email help, contact
 [info@arhamrumi.com](mailto:info@arhamrumi.com). No email address or name is
 requested in the forms, and nothing is submitted automatically by the app.
+
+In Review, choose **Copy report for feedback** for a privacy-safe summary.
+Then use **Help → Report a problem… → Open GitHub issue forms** and paste it
+yourself into the relevant form. Add what you actually recited and review the
+text before public submission.
 
 Useful details include:
 

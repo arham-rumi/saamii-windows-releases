@@ -1,10 +1,10 @@
 # Short tester checklist
 
-Try what is convenient in Saamii **0.1.29**. A short attempt
+Try what is convenient in Saamii **0.1.31**. A short attempt
 is enough; skip anything you cannot check. You can keep using your laptop for
 other work. No voice recording or transcript needs to be submitted.
 
-1. **Install and prepare.** Get the [release](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.1.29).
+1. **Install and prepare.** Get the [release](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.1.31).
    Follow [first-time setup](FIRST-TIME-SETUP.md) for the separate model import.
    Note the version in **Help → About Saamii** and any setup error.
 2. **Use real practice.** Leave **Tools → Sample preview** unchecked. Sample

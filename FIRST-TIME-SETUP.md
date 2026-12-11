@@ -1,4 +1,4 @@
-# Saamii 0.1.29: first-time setup
+# Saamii 0.1.31: first-time setup
 
 These instructions are for the installed Windows x64 app.
 You do not need Python, uv, Visual Studio or a development environment.
@@ -7,14 +7,13 @@ normal practice runs locally afterward.
 
 ## Install
 
-1. Download `Saamii-Setup-0.1.29.exe` from the [GitHub release](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.1.29).
-   Keep the matching `Saamii-0.1.29-SHA256SUMS.txt` if checking your download.
+1. Download `Saamii-Setup-0.1.31.exe` from the [0.1.31 release](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.1.31).
+   Keep the matching `Saamii-0.1.31-SHA256SUMS.txt` if checking your download.
 2. Close Saamii, then run the installer. Recognized existing versions update in
-   the same folder without uninstalling. Model files are kept. Read the recipient
-   terms and Microsoft appendix, select
+   the same folder without uninstalling. Model files are kept. Read the recipient terms and Microsoft appendix, select
    the acceptance checkbox if you agree, then continue. Installation is per-user.
    The installer is unsigned, so Windows may show an unfamiliar-app warning.
-3. Open Saamii from its installed shortcut. Its title/About should show 0.1.29.
+3. Open Saamii from its installed shortcut. Its title/About should show 0.1.31.
    Keep **Tools → Sample preview** unchecked for real microphone practice.
 
 The sources-and-notices ZIP contains matching third-party materials; it is
@@ -89,8 +88,8 @@ and prepare a fresh attempt. Reconnecting does not automatically record.
 In PowerShell, open the folder holding your installer and companion ZIP:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Saamii-Setup-0.1.29.exe
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Saamii-0.1.29-sources-and-notices.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Saamii-Setup-0.1.31.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Saamii-0.1.31-sources-and-notices.zip
 ```
 
 Compare each result with the release's checksum file; letter case is irrelevant.
@@ -108,3 +107,13 @@ individual missing words, pronunciation or tajweed, and cannot certify correct
 recitation. Processing is local; practice audio, transcripts and reports are
 not saved by the app or uploaded. The public model persists separately;
 operating-system paging/crash dumps are outside that application-level guarantee.
+
+## Share feedback safely
+
+In Review, choose **Copy report for feedback**. The summary contains version,
+passage references, duration and findings, without recordings or personal details.
+Copied text remains on your clipboard after Review closes.
+
+Choose **Help → Report a problem…**, then **Open GitHub issue forms**. Paste
+the summary into the relevant form and add what you actually recited. Review
+your text first: GitHub issues are public. Saamii submits nothing automatically.

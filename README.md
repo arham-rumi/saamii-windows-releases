@@ -14,8 +14,8 @@ Every feature is free and will always remain free.
 
 ## Download and get started
 
-[Download Saamii 0.1.29](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.1.29).
-See the [release notes](release-notes/0.1.29.md)
+[Download Saamii 0.1.31](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.1.31).
+See the [release notes](release-notes/0.1.31.md)
 for its scope, filenames, checksums and model download links.
 
 1. Download the release's setup EXE and install it. Python, uv and Visual Studio
@@ -31,7 +31,9 @@ and sessions shorter than the ten-minute recording limit.
 
 Existing users: close Saamii and run the new installer. Recognized versions
 update in place, preserving model files and the desktop-shortcut preference.
-This release also includes the Forest wordmark and Windows icons.
+This release includes matching Forest branding in About and a privacy-safe
+Copy report for feedback action in Review. Help → Report a problem opens the
+public issue forms; nothing is submitted automatically.
 
 ## Scope and limitations
 
