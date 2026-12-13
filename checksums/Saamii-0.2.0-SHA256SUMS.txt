@@ -1,0 +1,2 @@
+cb4f24cc3c433d0be817b03cc0c1c0484aa3cdf15f5b11cbaf09126309ecb4ef  Saamii-Setup-0.2.0.exe
+ab22997951de844227b18b66c862165cde20c70ab4caf6a0039a94dcfd0c0767  Saamii-0.2.0-sources-and-notices.zip

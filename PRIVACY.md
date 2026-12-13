@@ -22,6 +22,15 @@ installation metadata and the local terms-acceptance receipt are separate
 from practice data. The receipt records the terms revision and document hashes,
 without your name, a timestamp or telemetry.
 
+**Help → Check for updates** contacts the official public GitHub releases API
+only when you choose it. An optional update download contacts GitHub's release
+storage. No practice audio, transcript, report, passage selection, device ID or
+personal path is attached. These services receive ordinary network/request
+information, including your IP address. Startup does not check automatically.
+Verified public installers use a separate local update cache. Cancelling before
+launch removes that attempt's partial/saved file; an installer already launched
+is retained so its wizard can finish after Saamii closes. Model storage is separate.
+
 Opening a website, model download or email link is your explicit action and
 uses the selected external service. GitHub downloads/issues, Hugging Face
 downloads and email have their own privacy policies. Saamii does not

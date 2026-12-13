@@ -1,7 +1,7 @@
 # Help and feedback
 
 Start with [first-time setup](FIRST-TIME-SETUP.md) and the
-[0.1.31 release notes](release-notes/0.1.31.md).
+[0.2.0 release notes](release-notes/0.2.0.md).
 
 Try the [short tester checklist](TESTER-CHECKLIST.md), then choose a public
 [issue form](https://github.com/arham-rumi/saamii-windows-releases/issues/new/choose):
