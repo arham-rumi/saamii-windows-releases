@@ -1,100 +1,52 @@
-# Saamii 0.2.0: first-time setup
+> **Prepared 0.5.0 guide — not a public download announcement.**
+> Published 0.2.0 users should follow the [0.2.0 setup guide](https://github.com/arham-rumi/saamii-windows-releases/blob/v0.2.0/FIRST-TIME-SETUP.md).
+> The word features below require the separately prepared 0.5.0 build.
 
-These instructions are for the installed Windows x64 app.
-You do not need Python, uv, Visual Studio or a development environment.
-All app features are free. Model downloads require internet access once;
-normal practice runs locally afterward.
+# Saamii 0.5.0: install, upgrade and model setup
 
-## Install
+Windows x64. All features are free. Python, uv and Visual Studio are not required
+on a recipient PC. These instructions apply to the installed 0.5.0 app; check the
+[official release list](https://github.com/arham-rumi/saamii-windows-releases/releases)
+for available downloads. Models are separate first-time imports. Practice works
+offline after the models you use are ready.
 
-1. Download `Saamii-Setup-0.2.0.exe` from the [0.2.0 release](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.2.0).
-   Keep the matching `Saamii-0.2.0-SHA256SUMS.txt` if checking your download.
-2. Close Saamii, then run the installer. Recognized existing versions update in
-   the same folder without uninstalling. Model files are kept. Read the recipient terms and Microsoft appendix, select
-   the acceptance checkbox if you agree, then continue. Installation is per-user.
-   The installer is unsigned, so Windows may show an unfamiliar-app warning.
-3. Open Saamii from its installed shortcut. Its title/About should show 0.2.0.
-   Keep **Tools → Sample preview** unchecked for real microphone practice.
+## Install or upgrade
 
-The sources-and-notices ZIP contains matching third-party materials; it is
-not another installer, a model pack or Saamii's original application source.
-GitHub's automatic “Source code” archives are not the installer either.
+1. Use the matching `Saamii-Setup-0.5.0.exe`,
+   `Saamii-0.5.0-sources-and-notices.zip` and `Saamii-0.5.0-SHA256SUMS.txt` attachments.
+   The companion contains separately licensed library sources/notices, not app
+   source, models or another installer. GitHub's automatic source ZIP is different.
+2. Close Saamii and run setup. Recognized versions upgrade in the existing folder
+   without manual uninstall; model files stay in their separate store. Read the
+   recipient terms and Microsoft appendix, accept if you agree, then install.
+   Installation is per-user; the unsigned installer may trigger a Windows warning.
+3. Open the installed shortcut and check **Help → About Saamii** for **0.5.0**.
+   Keep Sample preview off for real practice. The main screen is Phase 1;
+   experimental word practice opens separately from Tools.
 
-## Download and import the recognition model
+The checked application payload needs about **134.4 MiB**, plus models, installer
+temporary space and any downloaded update cache. Small's three files total about
+**34.4 MiB**; the six optional files add about **73.1 MiB**. These disk figures are
+not RAM requirements or minimum-hardware guarantees.
 
-1. Open **Tools → Local model → Download links…**. Opening the list itself
-   does not download anything. Each file button opens your default browser.
-2. Download all three files below into one folder. You may use these direct
-   publisher links instead. They pin the revision Saamii accepts; do not choose
-   a newer revision, another model, `model.onnx` or a training dataset.
+## Required Small model for real practice
+
+Use **Tools → Local model → Download links** or these pinned publisher URLs.
+Save all three exact filenames into one folder, then choose **Import model** and
+select that folder. Existing users can reuse the verified model already installed.
 
 | Save as | Download | Bytes |
 | --- | --- | ---: |
-| `model.int8.onnx` | [Model](https://huggingface.co/Abdou/quran-asr-small/resolve/004f898639f3127a74eac1b898a2cb3ef0b5268d/model.int8.onnx) | 36,081,762 |
+| `model.int8.onnx` | [Small model](https://huggingface.co/Abdou/quran-asr-small/resolve/004f898639f3127a74eac1b898a2cb3ef0b5268d/model.int8.onnx) | 36,081,762 |
 | `tokens.txt` | [Tokens](https://huggingface.co/Abdou/quran-asr-small/resolve/004f898639f3127a74eac1b898a2cb3ef0b5268d/tokens.txt) | 180 |
-| `LICENSE` | [Original license](https://huggingface.co/Abdou/quran-asr-small/resolve/004f898639f3127a74eac1b898a2cb3ef0b5268d/LICENSE) | 1,062 |
+| `LICENSE` | [Original MIT license](https://huggingface.co/Abdou/quran-asr-small/resolve/004f898639f3127a74eac1b898a2cb3ef0b5268d/LICENSE) | 1,062 |
 
-3. If a small file opens as text in your browser, save the actual file using
-   its download/save option. Preserve its bytes and filename. Do not copy text
-   into an editor or save a web page. In File Explorer, show file extensions
-   to catch names such as `LICENSE.txt` or `tokens.txt.txt`.
-4. Return to Saamii, choose **Tools → Local model → Import model…**, and select
-   the folder containing the three files, rather than an individual file.
-5. Wait for readiness. Import checks file sizes and SHA-256, copies the assets
-   to your user-local model store and checks the native runtime. It starts no
-   practice recording. **Tools → Local model → Check model** rechecks readiness.
+If a file opens as text, save its actual original file; do not copy it into an
+editor or save an HTML page. Show filename extensions to catch doubled `.txt`
+suffixes. Imports verify size and SHA-256, store the public files locally and check
+the native runtime. **Check model** rechecks readiness without recording.
 
-The model remains stored locally for reuse. Do not delete its original license.
-You do not need to repeat the download/import for each practice session.
-
-## Check the microphone and practise
-
-1. Connect the microphone/headset before selecting it. Use **Refresh** if it
-   was connected after Saamii opened. A Bluetooth headset must expose an input
-   microphone, not just headphone playback, in Windows Sound settings.
-2. Select your input, choose **Test microphone**, speak briefly and check the
-   level/status. This short test discards its input. A device name alone does
-   not mean the microphone is working. If silent, check Windows microphone
-   permission for desktop apps, the selected input, mute switch and connection.
-3. Select 1–20 consecutive ayat within one surah, for Hafs 'an Asim practice.
-   Start with a short passage you know. Choose **Prepare**, wait for **Start**,
-   then choose **Start** to begin recording.
-4. Choose **Stop** before the ten-minute limit and wait for the report. Reaching
-   the recording limit ends/discards the attempt with an explanation, rather
-   than producing a normal report. Feedback is provided only after Stop.
-5. Review possible skips and uncertain/order notes. **Cancel** discards an
-   attempt; **Record again** or **Change passage** clears the current report.
-   Prepare and start each new attempt explicitly.
-
-If the headset disconnects, Windows locks or the laptop sleeps, the attempt
-may be discarded. Reconnect/unlock, return to setup, refresh/select the input
-and prepare a fresh attempt. Reconnecting does not automatically record.
-
-## If setup fails
-
-- **Missing/different model files:** use the exact three links above, let all
-  downloads finish, check filenames and import the folder again. No access key
-  or paid model subscription is part of Saamii's setup.
-- **Browser/network download failure:** retry the pinned publisher links in your
-  browser later. Downloading a different model will not satisfy verification.
-- **Storage/import failure:** check free disk space and write access to your
-  user profile. Do not run multiple imports at the same time.
-- **Preparation/runtime failure:** use Check model, confirm the input device,
-  then retry. Record the visible message if it persists; do not attach private
-  recordings, transcripts or unrelated desktop information.
-
-## Optional checksum check
-
-In PowerShell, open the folder holding your installer and companion ZIP:
-
-```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Saamii-Setup-0.2.0.exe
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Saamii-0.2.0-sources-and-notices.zip
-```
-
-Compare each result with the release's checksum file; letter case is irrelevant.
-A checksum detects mismatched bytes; it is not a code-signing signature.
-Model import performs its own integrity check against these pinned values:
+Small file hashes:
 
 ```text
 88f9df290d57b8890275d79187b77515aeeb12626a42bc76cbd0f8bfcaff00f0  model.int8.onnx
@@ -102,32 +54,112 @@ Model import performs its own integrity check against these pinned values:
 3a9d79091d3c680c22dfa9af3dc8dfa12e62f6f9eb94bad36361393453a5583c  LICENSE
 ```
 
-Saamii can miss omissions or give false warnings. It does not assess
-individual missing words, pronunciation or tajweed, and cannot certify correct
-recitation. Processing is local; practice audio, transcripts and reports are
-not saved by the app or uploaded. The public model persists separately;
-operating-system paging/crash dumps are outside that application-level guarantee.
+## Optional phoneme-content model
 
-## Share feedback safely
+You can skip this section and still use Phase 1 and baseline experimental word
+practice. The optional check is **off by default** and never confirms a word,
+repair, pronunciation or tajweed. It can only change qualifying baseline gaps to
+uncertain. It currently accepts **one selected ayah and a whole recording of at
+most 20 seconds**.
 
-In Review, choose **Copy report for feedback**. The summary contains version,
-passage references, duration and findings, without recordings or personal details.
-Copied text remains on your clipboard after Review closes.
+1. Open **Tools → Word practice (experimental)** and enable **Optional
+   phoneme-content check** to reveal its model panel.
+2. Use that panel's **Download links**, or save these six pinned files into a
+   **separate folder** from Small. The two models' `LICENSE` files are different.
 
-Choose **Help → Report a problem…**, then **Open GitHub issue forms**. Paste
-the summary into the relevant form and add what you actually recited. Review
-your text first: GitHub issues are public. Saamii submits nothing automatically.
+| Save as | Download | Bytes |
+| --- | --- | ---: |
+| `model.onnx` | [Tilawa v3 Full INT8](https://tilawa.dev/v3/models/tilawa-v3-full-c16-l256-int8/1/model.onnx) | 68,114,094 |
+| `ref-v3.json` | [Reference](https://raw.githubusercontent.com/yazinsai/tilawa/da592978384ef060fb5a752b2d4c94739b1c00fa/packages/tilawa-core/assets/ref-v3.json) | 8,517,268 |
+| `models-v3.json` | [Registry](https://raw.githubusercontent.com/yazinsai/tilawa/da592978384ef060fb5a752b2d4c94739b1c00fa/packages/tilawa-core/src/models-v3.json) | 34,800 |
+| `LICENSE` | [Original MIT license](https://raw.githubusercontent.com/yazinsai/tilawa/da592978384ef060fb5a752b2d4c94739b1c00fa/LICENSE) | 1,065 |
+| `NOTICE.md` | [Original notices](https://raw.githubusercontent.com/yazinsai/tilawa/da592978384ef060fb5a752b2d4c94739b1c00fa/NOTICE.md) | 7,256 |
+| `model-card.md` | [Original model card](https://raw.githubusercontent.com/yazinsai/tilawa/da592978384ef060fb5a752b2d4c94739b1c00fa/docs/model-card.md) | 19,405 |
 
-## Check for app updates
+3. Choose **Import phoneme files…**, select that six-file folder and wait. The app
+   verifies every size/hash and checks the native runtime. **Check phoneme files**
+   rechecks it; readiness states that no recording was started. Keep all original
+   notices: selected weights use CC BY 4.0; SDK/generated reference uses MIT with
+   underlying Tanzil provenance. This optional model does not replace Small.
+4. For its content check, select exactly one ayah and stop within 20 seconds.
+   Longer recordings, multi-ayah passages, unavailable files or an optional failure
+   retain baseline evidence with an explanatory status. You can turn the option
+   off; closing and reopening word practice starts it off again.
 
-Open **Help → Check for updates…** while Setup or Review is idle. A check
-contacts the official public GitHub release API; startup does not check. If a
-newer regular release is available, choose **Download update**, wait for size/
-SHA-256 verification, then choose **Install and close Saamii**. Complete the
-normal wizard. Models stay in their separate store; do not uninstall first.
+Exact optional-file hashes:
 
-Close the update dialog to cancel or choose Not now after downloading. No
-practice data is attached. Source/portable copies can view releases in a browser
-but in-place installation requires the installed Windows app.
+```text
+411d8e8b2767953c456bb0fe1daa937b7de8631f8e88e8fbed647c3b09c4f6b0  model.onnx
+9e9cdfa8e6cf394306b0980d9a0db33040aa187fbb1ad2c797271eaf555ed077  ref-v3.json
+98a1de9211291d36320c766399f946c531da7b515200aadeed28631515674f03  models-v3.json
+aaba1020f09b4d3798b1d6965d7ead0c0ddbaf5252a949fa5cc8120c2b8f27e5  LICENSE
+d0ab594f055ec8075648c309938850e198f557ac89619f5509b44b1e42ef6adf  NOTICE.md
+ed9b3edb339e5bff92ef09111ba2cf05c8394555556c11a0a509e06aa061e464  model-card.md
+```
 
-The 0.1.31 app predates this feature: install 0.2.0 manually once to obtain it.
+## Select an input and practise
+
+1. Connect a working microphone/headset, then **Refresh** and select it. A Bluetooth
+   headset needs an input microphone, not just playback. **Test microphone** is a
+   short discarded sound check; a listed device alone does not establish that it
+   works. Check its connection, mute control and Windows input/permission settings
+   if no level is detected.
+2. Use a passage in Hafs 'an Asim and choose the appropriate flow:
+   **Phase 1** uses up to 20 consecutive ayat in one surah; **Tools → Word practice
+   (experimental)** uses up to 256 selected words. There is no selectable riwayah
+   setting or automatic riwayah assessment.
+3. **Prepare** checks readiness without recording. Wait for **Start**, then choose
+   it yourself. Recite and press **Stop**: before ten minutes for Phase 1, before
+   60 seconds for baseline word practice, and within 20 seconds/one ayah for the
+   optional check. Reaching a recording cap discards the attempt. Feedback follows
+   Stop and processing; it is never live correction while reciting.
+4. Read evidence labels carefully. **Text match** is recognized text support;
+   **Could not confirm this word** can reflect an omission or recognition loss;
+   **Uncertain** remains unresolved. Optional content never becomes a confirmed
+   repair. Insufficient passage support can withhold a word assessment altogether.
+5. **Cancel** discards the attempt. Retry/change passage starts a fresh attempt;
+   disconnect/lock/sleep may discard it, and reconnecting never authorizes automatic
+   recording. Keep original notices with imported models.
+
+If optional preparation fails, turn that option off to continue with baseline
+word practice; if Small fails, import its matching files and recheck. Do not replace
+either model with an arbitrary newer export. No API key, payment or paid model
+subscription is needed. Report persistent messages in writing without private audio.
+
+## Integrity, privacy and updates
+
+Compare your installer and companion with the matching attached checksum file:
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Saamii-Setup-0.5.0.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Saamii-0.5.0-sources-and-notices.zip
+```
+
+Checksums detect mismatched bytes; they are not code signatures. Imports perform
+their own model integrity checks. Practice audio/recognition data stay local in
+memory and are not saved or uploaded by the app. Imported models and installation/
+update metadata persist separately; OS paging/crash dumps are outside that promise.
+Opening a download link contacts its publisher. No network download starts merely
+by showing the file list or practising with ready models.
+
+**Help → Check for updates** explicitly contacts the public GitHub release API.
+It offers newer regular releases only, not unpublished builds or GitHub prereleases.
+An optional update download is verified before **Install and close Saamii** opens
+the normal wizard. It is not a silent installation; models remain separate.
+Before 0.2.0, install a newer release manually once to obtain the update checker.
+
+**Help → Report a problem** opens the [public issue forms](https://github.com/arham-rumi/saamii-windows-releases/issues/new/choose).
+For word feedback, use the general setup/session form and identify **Word practice**,
+the optional checkbox state, version, passage and visible message. Do not attach
+recordings, private transcripts, personal paths, credentials or unrelated screenshots.
+Phase 1's **Copy report for feedback** is optional; review clipboard contents before
+sharing, since Windows may keep history/sync. The app submits nothing automatically.
+
+## Experimental limits
+
+Findings can be wrong. Word-omission accuracy on natural learners is not established;
+repeated words, repairs and weak recognition remain difficult. Pronunciation/tajweed
+and recitation correctness are not assessed. The present 0.5.0 checks include
+installed setup and controlled replay; the grouped live headset word recording →
+Stop → Review, fresh system/accessibility checks, broader capacity and clean-Windows
+offline acceptance remain pending. Use Saamii alongside a qualified Quran teacher.

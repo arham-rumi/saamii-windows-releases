@@ -1,6 +1,6 @@
 {
   "name": "Setup or session problem",
-  "description": "Report installation, model, microphone, recording, processing or recovery problems.",
+  "description": "Installation/session problems or experimental word evidence; written source references only.",
   "title": "[Setup/session]: ",
   "body": [
     {
@@ -15,10 +15,54 @@
       "attributes": {
         "label": "Saamii version",
         "description": "Find it in Help → About Saamii. If installation failed, use the installer filename.",
-        "placeholder": "0.2.0"
+        "placeholder": "0.2.0 or 0.5.0 — use your installed version"
       },
       "validations": {
         "required": true
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "practice-mode",
+      "attributes": {
+        "label": "Which mode were you using?",
+        "options": [
+          "Phase 1 ayah practice",
+          "Word practice (experimental)",
+          "Sample or fictional preview",
+          "Not sure"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "optional-phoneme",
+      "attributes": {
+        "label": "Optional phoneme-content check",
+        "description": "For word practice; off by default and not available in 0.2.0.",
+        "options": [
+          "Off / not applicable",
+          "On",
+          "Not sure"
+        ]
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "input",
+      "id": "word-source",
+      "attributes": {
+        "label": "Word source reference, if relevant",
+        "description": "Surah:ayah and source word number only; no private transcript. A gap is not a confirmed omission.",
+        "placeholder": "84:6, word 5; Uncertain after Stop"
+      },
+      "validations": {
+        "required": false
       }
     },
     {
@@ -30,12 +74,14 @@
         "options": [
           "Installation",
           "Model download or import",
+          "Optional phoneme files or content check",
           "Microphone selection or Test microphone",
           "Prepare",
           "Start or recording",
           "Stop, processing or report",
           "Record again, Change passage or Cancel",
           "Close or interruption recovery",
+          "Experimental word Review / evidence",
           "Other / not sure"
         ]
       },

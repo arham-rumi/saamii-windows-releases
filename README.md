@@ -7,59 +7,81 @@
 **Listen. Recite. Reflect.**
 
 Saamii (pronounced sa-mee-EE, “the listener”) is a Windows Quran recitation
-practice companion. Select a passage, recite, then review ayat you may have
-skipped. Feedback appears after you press **Stop**.
+practice companion. Select a passage, recite, then review possible omissions.
+Feedback appears after you press **Stop**. Every feature is free and will always
+remain free.
 
-Every feature is free and will always remain free.
-
-## Download and get started
+## Current public download: 0.2.0
 
 [Download Saamii 0.2.0](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.2.0).
-See the [release notes](release-notes/0.2.0.md)
-for its scope, filenames, checksums and model download links.
+This published version provides **Phase 1 skipped-ayah practice**. Use its
+[release notes](release-notes/0.2.0.md) and
+[version-specific setup guide](https://github.com/arham-rumi/saamii-windows-releases/blob/v0.2.0/FIRST-TIME-SETUP.md).
+The word-feature scope below describes prepared 0.5.0 and is not in 0.2.0.
 
-1. Download the release's setup EXE and install it. Python, uv and Visual Studio
-   are not needed. The installer is unsigned; Windows may show a warning.
-2. Follow [first-time setup](FIRST-TIME-SETUP.md) to download and import the
-   three pinned recognition-model files. The model is a separate download.
-3. Select and test your microphone, choose a passage, then **Prepare → Start**.
-4. Recite, press **Stop**, wait for processing and review the findings.
+Windows x64; Python, uv and Visual Studio are not needed. The unsigned installer
+may trigger a Windows warning. Import the separate pinned Small model, connect
+and test a working microphone, choose a passage, then **Prepare → Start → Stop**.
+Practice runs offline after model setup. Phase 1 supports Hafs 'an Asim practice
+within one surah, up to 20 consecutive ayat; stop before ten minutes.
 
-After installation and model setup, practice works offline. Saamii is
-for Windows x64 and Hafs 'an Asim, with up to 20 consecutive ayat in one surah
-and sessions shorter than the ten-minute recording limit.
+Recognized installations update in place and preserve separate model files.
+Since 0.2.0, **Help → Check for updates** explicitly checks newer regular public
+releases, verifies a chosen download and opens the normal upgrade wizard.
+There are no startup checks or silent installations. Versions before 0.2.0 need
+one manual installer upgrade to obtain that feature.
 
-Existing users: close Saamii and run the new installer. Recognized versions
-update in place, preserving model files and the desktop-shortcut preference.
-Install 0.2.0 manually once when upgrading from 0.1.31 or earlier. In 0.2.0,
-**Help → Check for updates** finds newer public releases on request, verifies the
-download, then lets you open the normal upgrade wizard. No startup checks or
-silent updates. Checking/downloading contacts GitHub; practice stays local.
-Forest branding, Copy report for feedback and Help → Report a problem remain;
-nothing is submitted automatically.
+## Prepared 0.5.0 — not published yet
 
-## Scope and limitations
+The [prepared notes](release-notes/0.5.0.md), [setup guide](FIRST-TIME-SETUP.md)
+and [checksums](checksums/Saamii-0.5.0-SHA256SUMS.txt) describe the new local build.
+They are documentation, not a public installer download. No 0.5.0 release or
+download link is available here yet; the update checker does not offer unpublished
+builds or GitHub prereleases.
 
-Saamii can give false warnings, miss omissions or remain uncertain. It does
-not assess individual missing words, pronunciation or tajweed, and cannot
-certify correct recitation. Use it alongside a qualified Quran teacher.
-Independent learner accuracy and clean-Windows offline installation are not
-yet established. Existing checks cover the developer's working Windows 10 x64
-laptop; other configurations remain unverified.
+Default practice remains Phase 1. A separate **Tools → Word practice (experimental)**
+flow adds word evidence, up to 256 selected words and sessions stopped before
+60 seconds. Its optional phoneme-content check is **off by default**, accepts one
+ayah recorded within 20 seconds and needs six additional pinned public files.
+It can make a qualifying gap uncertain; it cannot confirm a word or repair.
+Small remains required. Baseline practice stays available without the optional
+files, and missing/unavailable optional evidence keeps the baseline results.
+Reaching the recording cap discards the attempt.
+
+Word labels describe evidence: **Text match**, **Could not confirm this word**
+and **Uncertain**. They do not certify recitation. Repeated words, later repairs
+and weak recognition remain difficult; insufficient passage support can withhold
+word assessment. The separate fictional preview is sample data, not your voice.
+
+## Scope and limits
+
+Both modes can miss omissions, give false warnings or remain uncertain. Neither
+assesses pronunciation/tajweed or certifies correct recitation. Use Saamii
+alongside a qualified Quran teacher. Natural learner word accuracy, broader
+hardware/capacity and clean-Windows offline acceptance remain unestablished.
+Current 0.5.0 checks cover installed setup and controlled replay on the developer's
+working laptop; the grouped physical word recording → Stop → Review check and
+fresh system/accessibility checks remain pending.
+
+Practice audio/recognition data stay local in memory and are not saved or uploaded
+by the app. Models and installation/update metadata persist separately; OS paging
+and crash dumps are outside the app-level guarantee. Explicit download/update
+and issue links contact their external services. Nothing is submitted automatically.
 
 ## About this repository
 
-This repository hosts public download information, setup instructions, release
-notes and checksums. Saamii's original application source is private/proprietary.
-Third-party libraries, Quran text, fonts and models retain their respective
-terms; the matching source-and-notices ZIP accompanies each release. GitHub's
-automatic repository source archives contain these public documents, not the
-installer or private app code.
+This repository holds public download information, setup instructions, release
+notes, checksums and the approved logo. Original app source is private/proprietary.
+Third-party libraries, Quran text, fonts and models retain their own terms.
+Download the matching sources-and-notices ZIP with each release; GitHub's automatic
+source archives contain these public documents, not the installer or private code.
 
-See [credits](CREDITS.md), [privacy](PRIVACY.md) and [help and feedback](SUPPORT.md).
-Try the [short tester checklist](TESTER-CHECKLIST.md), then report a setup/session
-problem, possible false warning or missed skip using the [issue forms](https://github.com/arham-rumi/saamii-windows-releases/issues/new/choose).
-Written feedback is enough; do not attach private recordings or transcripts.
+See [credits](CREDITS.md), [privacy](PRIVACY.md), [help and feedback](SUPPORT.md)
+and the [optional short checklist](TESTER-CHECKLIST.md). For word observations,
+use the general setup/session [issue form](https://github.com/arham-rumi/saamii-windows-releases/issues/new?template=01-setup-session.yml).
+The false-warning/missed-skip forms remain for Phase 1 ayat. Written source
+references and visible messages are enough; do not attach recordings, transcripts,
+personal paths or credentials.
 
 Developed by [Arham Rumi](https://arhamrumi.com/) ·
 [info@arhamrumi.com](mailto:info@arhamrumi.com).

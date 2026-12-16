@@ -1,0 +1,2 @@
+2fdffa8edb7cce3fecca74f39b2b2ed33719cc52a62628a2e61c942b452ceaeb  Saamii-Setup-0.5.0.exe
+0ae1cb9034302a9fa842d251231fcea32e2f4356841dfbe853d3065e97ca0838  Saamii-0.5.0-sources-and-notices.zip

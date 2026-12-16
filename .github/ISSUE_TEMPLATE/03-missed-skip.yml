@@ -1,12 +1,12 @@
 {
-  "name": "Possible missed skip",
-  "description": "An ayah you believe you omitted was not flagged as a possible skip.",
+  "name": "Possible missed ayah skip",
+  "description": "Phase 1: An ayah you believe you omitted was not flagged as a possible skip.",
   "title": "[Possible missed skip]: ",
   "body": [
     {
       "type": "markdown",
       "attributes": {
-        "value": "Public issues are visible to everyone. Written details are enough: do not attach voice recordings, transcripts, personal paths, unrelated screenshots, credentials or device serial numbers. Do not paste private paths from error messages. Participation is voluntary. Saamii does not submit anything automatically. For an optional short walkthrough, see https://github.com/arham-rumi/saamii-windows-releases/blob/master/TESTER-CHECKLIST.md ."
+        "value": "Public issues are visible to everyone. Written details are enough: do not attach voice recordings, transcripts, personal paths, unrelated screenshots, credentials or device serial numbers. Do not paste private paths from error messages. Participation is voluntary. Saamii does not submit anything automatically. For an optional short walkthrough, see https://github.com/arham-rumi/saamii-windows-releases/blob/master/TESTER-CHECKLIST.md . This form is for Phase 1 ayat. For experimental word evidence, use Setup or session problem and include source word numbers; word gaps remain unconfirmed."
       }
     },
     {
@@ -15,7 +15,7 @@
       "attributes": {
         "label": "Saamii version",
         "description": "Find it in Help → About Saamii. If installation failed, use the installer filename.",
-        "placeholder": "0.2.0"
+        "placeholder": "0.2.0 or 0.5.0 — use your installed version"
       },
       "validations": {
         "required": true
