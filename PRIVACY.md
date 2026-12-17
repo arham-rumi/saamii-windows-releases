@@ -17,13 +17,13 @@ details. Copied text may remain in Windows clipboard history or synchronization
 after Review closes. Review it before sharing; Saamii does not erase clipboard
 history or automatically paste/submit it.
 
-The imported Small model is stored locally for reuse. Prepared 0.5.0 also has a
+The imported Small model is stored locally for reuse. Saamii 0.5.0 also has a
 separate optional six-file phoneme model/reference store with original notices.
 It is off by default; explicit import and readiness checks start no recording.
 Baseline word practice does not require those extra files. Word processing and
 the optional check use local memory after Stop, and clear session data afterward;
 neither saves/uploads your audio or recognized text. No user voice is used for
-model training by the app. These word features are not in published 0.2.0.
+model training by the app.
 
 Windows installation metadata and the local terms-acceptance receipt are separate
 from practice data. The receipt records the terms revision and document hashes,

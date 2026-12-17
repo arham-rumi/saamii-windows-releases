@@ -1,7 +1,3 @@
-> **Prepared 0.5.0 guide — not a public download announcement.**
-> Published 0.2.0 users should follow the [0.2.0 setup guide](https://github.com/arham-rumi/saamii-windows-releases/blob/v0.2.0/FIRST-TIME-SETUP.md).
-> The word features below require the separately prepared 0.5.0 build.
-
 # Saamii 0.5.0: install, upgrade and model setup
 
 Windows x64. All features are free. Python, uv and Visual Studio are not required
@@ -106,8 +102,8 @@ ed9b3edb339e5bff92ef09111ba2cf05c8394555556c11a0a509e06aa061e464  model-card.md
    if no level is detected.
 2. Use a passage in Hafs 'an Asim and choose the appropriate flow:
    **Phase 1** uses up to 20 consecutive ayat in one surah; **Tools → Word practice
-   (experimental)** uses up to 256 selected words. There is no selectable riwayah
-   setting or automatic riwayah assessment.
+   (experimental)** uses up to 20 consecutive ayat in one surah and 256 selected
+   words. There is no selectable riwayah setting or automatic riwayah assessment.
 3. **Prepare** checks readiness without recording. Wait for **Start**, then choose
    it yourself. Recite and press **Stop**: before ten minutes for Phase 1, before
    60 seconds for baseline word practice, and within 20 seconds/one ayah for the

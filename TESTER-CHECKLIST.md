@@ -1,12 +1,10 @@
 # Optional short practice checklist
 
 Try only what is convenient; no recording or transcript needs to be submitted.
-Keep using your laptop for other work. The current public app is **0.2.0**, which
-supports Phase 1 only. The 0.5.0 word checks below are for the **prepared, unpublished
-build** and do not establish that its installer is publicly available.
+These checks apply to the public **0.5.0** release. Word practice is experimental.
 
-1. **Install and check the version.** Use the [public 0.2.0 release](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.2.0)
-   or a separately supplied matching build. Read its [notes](release-notes/0.2.0.md)
+1. **Install and check the version.** Use the [public 0.5.0 release](https://github.com/arham-rumi/saamii-windows-releases/releases/tag/v0.5.0).
+   Read its [notes](release-notes/0.5.0.md)
    and [setup instructions](FIRST-TIME-SETUP.md); check **Help → About Saamii**.
 2. **Check your input.** Connect a working microphone, Refresh/select it and
    optionally use **Test microphone**. No practice recording begins until Start.
@@ -15,9 +13,9 @@ build** and do not establish that its installer is publicly available.
    Prepare → Start → Stop before ten minutes. Note false flags, uncertainty and
    later-return/order handling. A deliberate internal-ayah omission is optional;
    it is not required to give useful written feedback.
-4. **Prepared 0.5.0 only — word practice:** open Tools → Word practice
-   (experimental), keep the optional check off, choose a short passage within
-   256 words and Stop before 60 seconds. Note Text match, Could not confirm this
+4. **Word practice:** open Tools → Word practice (experimental), keep the
+   optional check off, choose up to 20 consecutive ayat in one surah and 256 words,
+   and Stop before 60 seconds. Note Text match, Could not confirm this
    word or Uncertain labels using source word numbers; these are not verdicts.
    Reaching the cap discards the attempt.
 5. **Optional content check, if convenient:** import its six pinned files once,

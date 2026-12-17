@@ -1,9 +1,9 @@
 # Help and feedback
 
-Published **0.2.0** users: follow the [version-specific setup guide](https://github.com/arham-rumi/saamii-windows-releases/blob/v0.2.0/FIRST-TIME-SETUP.md)
-and [release notes](release-notes/0.2.0.md). The [prepared 0.5.0 guide](FIRST-TIME-SETUP.md)
-and [notes](release-notes/0.5.0.md) cover experimental word features that are **not
-published yet**. Optional feedback is welcome; participation is never required.
+For **0.5.0**, see the [setup guide](FIRST-TIME-SETUP.md) and
+[release notes](release-notes/0.5.0.md). For **0.2.0**, use its
+[version-specific setup guide](https://github.com/arham-rumi/saamii-windows-releases/blob/v0.2.0/FIRST-TIME-SETUP.md).
+Feedback is optional.
 
 Choose a public [issue form](https://github.com/arham-rumi/saamii-windows-releases/issues/new/choose):
 

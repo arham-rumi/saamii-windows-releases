@@ -12,7 +12,7 @@ software possible. These acknowledgements do not imply endorsement.
 - **Recognition model:** [Abdou's Quran ASR Small](https://huggingface.co/Abdou/quran-asr-small),
   with its original MIT notice retained alongside the imported model. Use the
   exact pinned files listed in [setup](FIRST-TIME-SETUP.md).
-- **Optional phoneme-content assets in prepared 0.5.0:**
+- **Optional phoneme-content assets in 0.5.0:**
   [Tilawa v3 Full](https://github.com/yazinsai/tilawa/tree/da592978384ef060fb5a752b2d4c94739b1c00fa),
   by yazinsai and contributors. The unchanged selected INT8 version-1 weights
   are declared CC BY 4.0 in the pinned model card; SDK/generated reference uses
@@ -21,7 +21,6 @@ software possible. These acknowledgements do not imply endorsement.
   frontend; upstream SDK/generator/Node runtime and historical teacher/NPL assets
   are not bundled. The [six pinned files](FIRST-TIME-SETUP.md#optional-phoneme-content-model)
   are separate imports. The optional check does not assess pronunciation or tajweed.
-  These features are not in the published 0.2.0 app.
 - **Recognition and audio libraries:** sherpa-onnx, ONNX Runtime,
   kaldi-native-fbank, NumPy, sounddevice and PortAudio, including their
   incorporated components and notices.
